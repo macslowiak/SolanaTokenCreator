@@ -1,0 +1,21 @@
+{
+  "name": "test-wallet",
+  "version": "1.0.0",
+  "description": "Script to create Solana wallet for token deployment",
+  "main": "create_wallet.js",
+  "scripts": {
+    "create-wallet": "node create_wallet.js"
+  },
+  "keywords": [
+    "solana",
+    "wallet",
+    "crypto"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.87.6",
+    "dotenv": "^16.3.1"
+  }
+}
+

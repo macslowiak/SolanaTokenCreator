@@ -1,0 +1,10 @@
+target/
+.DS_Store
+**/*.rs.bk
+node_modules/
+.env
+wallet_credentials.json
+test-ledger/
+*.log
+.anchor/
+

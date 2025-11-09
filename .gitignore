@@ -1,0 +1,47 @@
+# Editor history
+.history/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+target/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Wallet credentials (security)
+**/wallet_credentials.json
+**/mint_keypair.json
+
+# Solana
+test-ledger/
+.anchor/
+
+# Temporary files
+*.tmp
+*.temp
+

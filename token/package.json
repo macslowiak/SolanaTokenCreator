@@ -1,0 +1,36 @@
+{
+  "name": "token",
+  "version": "1.0.0",
+  "description": "Token with advanced tokenomics, governance, and staking",
+  "main": "index.js",
+  "scripts": {
+    "generate-program-id": "node scripts/generate_program_id.js",
+    "build": "anchor build",
+    "test": "anchor test",
+    "deploy:devnet": "node scripts/deploy.js devnet",
+    "deploy:mainnet": "node scripts/deploy.js mainnet",
+    "initialize": "node scripts/initialize.js"
+  },
+  "keywords": [
+    "solana",
+    "token",
+    "crypto",
+    "anchor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.29.0",
+    "@solana/web3.js": "^1.87.6",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/chai": "^5.2.3",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^20.10.0",
+    "chai": "^4.3.10",
+    "mocha": "^10.2.0",
+    "ts-mocha": "^10.0.0",
+    "typescript": "^5.3.3"
+  }
+}
