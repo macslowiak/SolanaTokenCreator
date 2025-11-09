@@ -1,7 +1,7 @@
 {
   "name": "token",
   "version": "1.0.0",
-  "description": "Token with advanced tokenomics, governance, and staking",
+  "description": "Token with advanced tokenomics and vesting",
   "main": "index.js",
   "scripts": {
     "generate-program-id": "node scripts/generate_program_id.js",

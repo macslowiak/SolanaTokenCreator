@@ -13,7 +13,7 @@ A comprehensive Solana token implementation with advanced features including:
 - Logarithmic unlock schedules for gradual token release
 - Configurable allocation percentages for each wallet type
 - Lock percentages applied to each wallet's allocation
-- Supports vesting for: Marketing, Development, Staking, and Airdrops wallets
+- Supports vesting for: Marketing, Development, and Airdrops wallets
 - Public wallet receives full allocation immediately (no vesting/locking)
 - Automatic distribution of unlocked tokens during initialization
 - Configurable vesting duration and logarithmic coefficient
@@ -92,17 +92,16 @@ cp .env.example .env
    - Network (devnet/mainnet-beta)
    - Wallet path
    - Token details (name, symbol, decimals)
-   - Allocation percentages for Marketing, Development, Staking, Airdrops (Public is calculated as remainder)
+   - Allocation percentages for Marketing, Development, Airdrops (Public is calculated as remainder)
    - Lock percentages for each wallet
    - Vesting duration and logarithmic coefficient
-   - Wallet addresses (marketing, team, staking, airdrop, public)
+   - Wallet addresses (marketing, team, airdrop, public)
 
 ### Required Wallet Addresses
 
 You need to provide token account addresses for:
 - `MARKETING_WALLET` - Receives marketing allocation (with vesting if locked)
 - `TEAM_WALLET` - Receives development/team allocation (with vesting if locked)
-- `STAKING_WALLET` - Receives staking allocation (with vesting if locked)
 - `AIRDROP_WALLET` - Receives airdrop allocation (with vesting if locked)
 - `PUBLIC_WALLET` - Receives public allocation immediately (no vesting/locking, optional, can be set to 0%)
 
@@ -271,9 +270,9 @@ token/
 3. **Vesting**: Vesting uses logarithmic unlock schedules. Tokens gradually unlock over the vesting duration based on elapsed time. **Note**: The public wallet is exempt from vesting and always receives its full allocation immediately.
 
 4. **Token Allocation**: 
-   - Allocation percentages determine how much of total supply goes to Marketing, Development, Staking, and Airdrops wallets
+   - Allocation percentages determine how much of total supply goes to Marketing, Development, and Airdrops wallets
    - Public wallet allocation is automatically calculated as remainder (100% - sum of other allocations)
-   - Lock percentages determine how much of each wallet's allocation is locked (Marketing, Development, Staking, Airdrops only)
+   - Lock percentages determine how much of each wallet's allocation is locked (Marketing, Development, Airdrops only)
    - Public wallet has no locking mechanism - it always receives 100% of its allocation immediately
    - Remaining tokens (after lock percentage) are distributed immediately to wallets during initialization
 

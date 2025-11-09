@@ -31,8 +31,8 @@ Edit `.env` and fill in all required values:
 - Network (start with `devnet` for testing)
 - Wallet path (point to your `wallet_credentials.json`)
 - Token details (name, symbol, decimals)
-- All wallet addresses (marketing, team, staking, airdrop, public)
-- Allocation percentages for Marketing, Development, Staking, Airdrops (Public is calculated as remainder)
+- All wallet addresses (marketing, team, airdrop, public)
+- Allocation percentages for Marketing, Development, Airdrops (Public is calculated as remainder)
 - Lock percentages for each wallet
 - Vesting duration and logarithmic coefficient
 
@@ -113,7 +113,7 @@ This script will:
 - Initialize the token state with your configuration
 - Calculate allocations for each wallet
 - Lock specified percentages and distribute unlocked tokens immediately
-- Set up vesting schedules for locked tokens (Marketing, Development, Staking, Airdrops)
+- Set up vesting schedules for locked tokens (Marketing, Development, Airdrops)
 - Distribute full allocation to public wallet immediately (no vesting)
 
 **Verify**:
@@ -127,7 +127,7 @@ Before mainnet deployment, thoroughly test:
 - [ ] Token transfers (standard SPL token transfers)
 - [ ] Burn functionality
 - [ ] Token allocation and distribution
-- [ ] Vesting claim functionality (for Marketing, Development, Staking, Airdrops)
+- [ ] Vesting claim functionality (for Marketing, Development, Airdrops)
 - [ ] Public wallet receives full allocation immediately (no vesting)
 - [ ] Lock percentages are correctly applied (except public wallet)
 - [ ] Logarithmic unlock calculations
@@ -189,7 +189,7 @@ After deployment, verify:
 
 4. **Token Distribution**:
    - Verify unlocked tokens were distributed to wallets
-   - Check locked tokens are in vesting escrow accounts (Marketing, Development, Staking, Airdrops)
+   - Check locked tokens are in vesting escrow accounts (Marketing, Development, Airdrops)
    - Verify public wallet received full allocation immediately (no vesting escrow)
    - Verify vesting schedules are configured correctly for wallets with locking
 
@@ -223,7 +223,7 @@ anchor build
 - [ ] Lock percentages applied correctly (except public wallet)
 - [ ] Unlocked tokens distributed to wallets
 - [ ] Public wallet received full allocation immediately
-- [ ] Vesting schedules configured (Marketing, Development, Staking, Airdrops)
+- [ ] Vesting schedules configured (Marketing, Development, Airdrops)
 - [ ] Tested all major functions (burn, claim)
 - [ ] Ownership renounced (if desired)
 - [ ] Documentation updated with actual addresses
@@ -245,9 +245,9 @@ anchor build
 
 3. **Verify**:
    - All addresses before deployment (must be token accounts)
-   - Allocation percentages for Marketing, Development, Staking, Airdrops add up to ≤ 100%
+   - Allocation percentages for Marketing, Development, Airdrops add up to ≤ 100%
    - Public wallet allocation is automatically calculated as remainder (100% - sum of others)
-   - Lock percentages are reasonable (0-100% per wallet for Marketing, Development, Staking, Airdrops only)
+   - Lock percentages are reasonable (0-100% per wallet for Marketing, Development, Airdrops only)
    - Public wallet has no locking - it always receives full allocation immediately
    - Vesting duration is appropriate
    - Logarithmic coefficient is set correctly
@@ -262,9 +262,8 @@ anchor build
 ## Next Steps
 
 After successful deployment:
-1. Integrate with web app
-2. Set up monitoring and analytics
-3. Create user documentation
-4. Plan token distribution
-5. Set up marketing campaigns
+1. Set up monitoring and analytics
+2. Create user documentation
+3. Plan token distribution
+4. Set up marketing campaigns
 
